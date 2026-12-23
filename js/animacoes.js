@@ -94,6 +94,7 @@ if (!parado) {
     if (i > 0) letras[i - 1].className = ""
     if (i === letras.length) {
       blocoTerminal.classList.remove("a-escrever", "a-teclar")
+      blocoTerminal.classList.add("acabou")
       return
     }
     letras[i].className = "por-escrever agora"
