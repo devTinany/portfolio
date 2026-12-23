@@ -17,6 +17,8 @@
     document.querySelector('meta[name="description"]').content =
       "Garciano Tinany, full stack developer based in Angola. Complete web systems with Next.js, React, Node.js and MySQL."
     document.querySelectorAll("[data-en]").forEach((el) => { el.innerHTML = el.dataset.en })
+    // imagens dos projetos com o texto em ingles
+    document.querySelectorAll("[data-en-src]").forEach((el) => { el.src = el.dataset.enSrc })
     document.querySelectorAll("[data-en-alt]").forEach((el) => { el.alt = el.dataset.enAlt })
     document.querySelectorAll("[data-en-aria]").forEach((el) => { el.setAttribute("aria-label", el.dataset.enAria) })
   }
@@ -30,25 +32,16 @@
     location.href = url.toString()
   })
 
-  // tecnologias: a faixa que corre e a seccao stack
-  const t = (pt, en) => (lingua === "en" ? en : pt)
-  const ico = (n) => `<span class="ico" style="-webkit-mask-image:url(img/icones/${n}.svg);mask-image:url(img/icones/${n}.svg)"></span>`
-
-  const faixa = [["nextdotjs", "Next.js"], ["react", "React"], ["typescript", "TypeScript"], ["nodedotjs", "Node.js"],
-    ["express", "Express"], ["mysql", "MySQL"], ["tailwindcss", "Tailwind CSS"], ["git", "Git"], ["figma", "Figma"]]
-  const volta = faixa.map(([i, n]) => `<span>${ico(i)}${n}</span><b>&#10022;</b>`).join("")
-  document.querySelector(".faixa-trilho").innerHTML = volta + volta
-
-  const grupos = [
-    { nome: "Frontend", itens: [["nextdotjs", "Next.js"], ["react", "React"], ["typescript", "TypeScript"], ["javascript", "JavaScript"], ["tailwindcss", "Tailwind CSS"], ["html5", "HTML5"], ["css3", "CSS3"]], extra: [] },
-    { nome: "Backend", itens: [["nodedotjs", "Node.js"], ["express", "Express"], ["jsonwebtokens", "JWT"], ["brevo", "Brevo"]], extra: [t("APIs REST", "REST APIs"), "bcrypt", t("Envio de emails", "Transactional email")] },
-    { nome: t("Base de dados", "Database"), itens: [["mysql", "MySQL"], ["base", "TiDB Cloud"]], extra: [t("Transações", "Transactions"), t("Índices e vistas", "Indexes and views"), t("Cópias de segurança", "Backups")] },
-    { nome: t("Ferramentas", "Tools"), itens: [["git", "Git"], ["github", "GitHub"], ["vercel", "Vercel"], ["render", "Render"], ["figma", "Figma"]], extra: [] }
+  // tecnologias com a cor de cada marca: a faixa que corre e os cartoes
+  const tecnologias = [
+    ["nextdotjs", "Next.js", "#FFFFFF"], ["react", "React", "#61DAFB"], ["typescript", "TypeScript", "#3178C6"],
+    ["javascript", "JavaScript", "#F7DF1E"], ["nodedotjs", "Node.js", "#5FA04E"], ["express", "Express", "#FFFFFF"],
+    ["mysql", "MySQL", "#5B9BD5"], ["tailwindcss", "Tailwind CSS", "#06B6D4"], ["docker", "Docker", "#2496ED"],
+    ["html5", "HTML5", "#E34F26"], ["css3", "CSS3", "#1572B6"], ["git", "Git", "#F05032"],
+    ["github", "GitHub", "#FFFFFF"], ["figma", "Figma", "#F24E1E"]
   ]
-  document.getElementById("lista-stack").innerHTML = grupos.map((g) => `
-    <div class="stack-grupo">
-      <h5>${g.nome}</h5>
-      <ul>${g.itens.map(([i, n]) => `<li>${ico(i)}<span>${n}</span></li>`).join("")}</ul>
-      ${g.extra.length ? `<p class="stack-extra">${g.extra.map((e) => `<span>${e}</span>`).join("")}</p>` : ""}
-    </div>`).join("")
+  const ico = (i, cor) => `<span class="ico" style="background:${cor};-webkit-mask-image:url(img/icones/${i}.svg);mask-image:url(img/icones/${i}.svg)"></span>`
+  const volta = tecnologias.map(([i, nome, cor]) => `<span>${ico(i, cor)}${nome}</span>`).join("")
+  document.querySelector(".faixa-trilho").innerHTML = volta + volta
+  document.getElementById("lista-tec").innerHTML = tecnologias.map(([i, nome, cor]) => `<li>${ico(i, cor)}${nome}</li>`).join("")
 })()

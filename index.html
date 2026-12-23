@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Garciano Tinany | Desenvolvedor Full Stack</title>
   <meta name="description" content="Garciano Tinany, desenvolvedor full stack em Angola. Sistemas web completos com Next.js, React, Node.js e MySQL.">
-  <meta name="theme-color" content="#07090a">
+  <meta name="theme-color" content="#0a0f0d">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
   <meta property="og:type" content="website">
@@ -20,7 +20,7 @@
       "@type": "Person",
       "name": "Garciano Tinany",
       "jobTitle": "Full Stack Developer",
-      "address": { "@type": "PostalAddress", "addressLocality": "Luanda", "addressCountry": "AO" },
+      "address": { "@type": "PostalAddress", "addressCountry": "AO" },
       "url": "https://devtinany.github.io/portfolio/",
       "sameAs": ["https://github.com/devTinany", "https://www.linkedin.com/in/garciano-tinany-03b624430/"]
     }
@@ -28,7 +28,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/estilo.css">
 
   <script type="importmap">
@@ -37,350 +37,253 @@
 </head>
 <body>
 
-  <!-- ecra de entrada -->
-  <div class="entrada" aria-hidden="true">
-    <div class="entrada-nome"><span>Garciano</span> <em>Tinany</em></div>
-    <div class="entrada-barra"><i></i></div>
-    <div class="entrada-conta">000</div>
-  </div>
-
-  <div class="cursor" aria-hidden="true"></div>
-  <div class="grao" aria-hidden="true"></div>
-
   <header class="topo">
-    <a href="#inicio" class="marca" aria-label="Início" data-en-aria="Home">
-      <span class="monograma">GT</span>
-      <span class="marca-texto">Garciano Tinany</span>
-    </a>
-    <nav class="menu" aria-label="Principal">
-      <a href="#projetos" data-en="Work">Projeto</a>
-      <a href="#arquitetura" data-en="Architecture">Arquitetura</a>
-      <a href="#sobre" data-en="About">Sobre</a>
-      <a href="#stack">Stack</a>
-      <button class="idioma" type="button" aria-label="Mudar para inglês" data-en-aria="Switch to Portuguese"><span class="idioma-pt">PT</span><span class="idioma-en">EN</span></button>
-      <a href="#contacto" class="menu-destaque magnetico" data-en="Contact">Contacto</a>
-    </nav>
+    <div class="topo-dentro">
+      <a href="#inicio" class="marca" aria-label="Início" data-en-aria="Home">
+        <span class="marca-codigo">&lt;/&gt;</span>
+        <span>Garciano<b>Tinany</b></span>
+        <span class="marca-caminho" aria-hidden="true">~/<span class="caminho-nome">inicio</span></span>
+      </a>
+      <nav class="menu" id="menu" aria-label="Principal" data-en-aria="Main">
+        <a href="#inicio" data-en="Home">Início</a>
+        <a href="#sobre" data-en="About">Sobre</a>
+        <a href="#tecnologias" data-en="Stack">Tecnologias</a>
+        <a href="#percurso" data-en="Journey">Percurso</a>
+        <a href="#projetos" data-en="Projects">Projetos</a>
+        <a href="#contacto" data-en="Contact">Contacto</a>
+      </nav>
+      <div class="topo-acoes">
+        <button class="idioma" type="button" aria-label="Mudar para inglês" data-en-aria="Switch to Portuguese"><span class="idioma-pt">PT</span><span class="idioma-en">EN</span></button>
+        <button class="abrir-menu" type="button" aria-label="Abrir o menu" data-en-aria="Open menu" aria-controls="menu" aria-expanded="false"><i></i><i></i><i></i></button>
+      </div>
+    </div>
   </header>
+
+  <!-- grelha do fundo, como num terminal -->
+  <div class="grelha" aria-hidden="true"></div>
 
   <main>
     <!-- inicio -->
     <section class="hero" id="inicio">
       <canvas class="cena" aria-hidden="true"></canvas>
-      <div class="hero-conteudo">
-        <p class="hero-etiqueta"><span class="ponto"></span> <span data-en="Open to remote work">Disponível para trabalho remoto</span></p>
-        <h1 class="hero-titulo">
-          <span class="linha" data-en="I build <em>complete</em>">Construo sistemas</span>
-          <span class="linha" data-en="web systems,">web <em>completos</em>,</span>
-          <span class="linha" data-en="from server to interface.">do servidor à interface.</span>
-        </h1>
-        <p class="hero-texto" data-en="I'm Garciano, a full stack developer. I work with Next.js, React, Node.js and MySQL, and I like software that solves real problems for the people who use it every day.">
-          Sou o Garciano, desenvolvedor full stack. Trabalho com Next.js, React, Node.js e MySQL,
-          e gosto de software que resolve problemas reais de quem o usa todos os dias.
-        </p>
-        <div class="hero-botoes">
-          <a href="#projetos" class="botao botao-cheio magnetico"><span data-en="See the project">Ver o projeto</span></a>
-          <a href="https://tinany-market.vercel.app" target="_blank" rel="noopener" class="botao botao-linha magnetico"><span data-en="Open Tinany Market">Abrir o Tinany Market</span><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-        </div>
-      </div>
-
-      <div class="hero-rodape">
-        <p class="hero-local"><span>Luanda, Angola</span><span class="hero-hora" aria-label="Hora em Luanda" data-en-aria="Time in Luanda">--:--</span><span class="hero-fuso">GMT+1</span></p>
-        <div class="hero-redes">
-          <a href="https://github.com/devTinany" target="_blank" rel="noopener" aria-label="GitHub" class="magnetico"><span class="ico" style="-webkit-mask-image:url(img/icones/github.svg);mask-image:url(img/icones/github.svg)"></span></a>
-          <a href="https://www.linkedin.com/in/garciano-tinany-03b624430/" target="_blank" rel="noopener" aria-label="LinkedIn" class="magnetico"><span class="ico" style="-webkit-mask-image:url(img/icones/linkedin.svg);mask-image:url(img/icones/linkedin.svg)"></span></a>
-        </div>
-      </div>
-    </section>
-
-    <!-- faixa de tecnologias -->
-    <div class="faixa" aria-hidden="true">
-      <div class="faixa-trilho"></div>
-    </div>
-
-    <!-- projeto principal -->
-    <section class="seccao" id="projetos">
-      <div class="seccao-cabeca">
-        <span class="seccao-num">01</span>
-        <h2 class="seccao-titulo revela" data-en="Featured <em>project</em>">Projeto em <em>destaque</em></h2>
-      </div>
-
-      <article class="destaque">
-        <div class="destaque-info">
-          <p class="destaque-tipo" data-en="Point of sale system &middot; 2026">Sistema de ponto de venda &middot; 2026</p>
-          <h3 class="destaque-nome">Tinany Market</h3>
-          <p class="destaque-texto" data-en="A web system to run a supermarket: barcode sales, cash register, stock, customers, orders, promotions and reports. Built from scratch, from the database design to the checkout screen, and live online with demo data that resets every night.">
-            Sistema web para gerir um supermercado: vendas com leitor de código de barras, caixa,
-            stock, clientes, encomendas, promoções e relatórios. Feito de raiz, do desenho das
-            tabelas ao ecrã de venda, e publicado online com dados de demonstração que voltam ao
-            início todas as noites.
-          </p>
-          <ul class="destaque-tags">
-            <li>Next.js 16</li><li>React 19</li><li>TypeScript</li><li>Tailwind 4</li>
-            <li>Node.js</li><li>Express 5</li><li>MySQL</li>
-          </ul>
-          <div class="destaque-botoes">
-            <a href="https://tinany-market.vercel.app" target="_blank" rel="noopener" class="botao botao-cheio magnetico"><span data-en="Try it online">Experimentar online</span></a>
-            <a href="https://github.com/devTinany/tinany-market" target="_blank" rel="noopener" class="botao botao-linha magnetico"><span data-en="View the code">Ver o código</span><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-          </div>
-          <p class="destaque-nota" data-en="Use the &quot;Entrar como visitante&quot; (guest) button. The free server can take up to a minute to wake up.">Entra com o botão "Entrar como visitante". O servidor gratuito pode levar até um minuto a acordar.</p>
-        </div>
-
-        <div class="destaque-ecra">
-          <div class="janela">
-            <div class="janela-barra"><i></i><i></i><i></i><span>tinany-market.vercel.app</span></div>
-            <div class="janela-imagens">
-              <img src="img/painel.png" alt="Painel do Tinany Market com receita, lucro e gráficos do mês" data-en-alt="Tinany Market dashboard with revenue, profit and monthly charts" loading="lazy">
-              <img src="img/vendas.png" alt="Ecrã de vendas do Tinany Market" data-en-alt="Tinany Market sales screen" loading="lazy">
-              <img src="img/produtos.png" alt="Lista de produtos do Tinany Market" data-en-alt="Tinany Market product list" loading="lazy">
-            </div>
-          </div>
-        </div>
-      </article>
-
-      <div class="numeros">
-        <div class="numero"><strong data-conta="26">0</strong><span data-en="database tables">tabelas na base de dados</span></div>
-        <div class="numero"><strong data-conta="64">0</strong><span data-en="permissions across 4 access levels">permissões em 4 níveis de acesso</span></div>
-        <div class="numero"><strong data-conta="23">0</strong><span data-en="API route modules">módulos de rotas na API</span></div>
-        <div class="numero"><strong data-conta="10000" data-mais="+">0</strong><span data-en="sales in the demo data">vendas nos dados de demonstração</span></div>
-      </div>
-
-      <!-- mosaico com o que o sistema faz -->
-      <div class="mosaico-cabeca">
-        <h4 class="pequeno-titulo" data-en="Inside the system">Por dentro do sistema</h4>
-        <p data-en="Real screens from the live version, with the decisions behind them.">Ecrãs reais da versão online, e as decisões por trás deles.</p>
-      </div>
-      <div class="mosaico">
-        <figure class="bloco bloco-painel">
-          <div class="bloco-imagem"><img src="img/painel.png" alt="" loading="lazy"></div>
-          <figcaption>
-            <h5 data-en="A dashboard for the manager">Um painel para o gerente</h5>
-            <p data-en="Revenue and profit by day, paid sales, new customers, low stock and revenue by payment method, always compared with the previous period.">Receita e lucro por dia, vendas pagas, clientes novos, stock baixo e receita por forma de pagamento, sempre comparados com o período anterior.</p>
-          </figcaption>
-        </figure>
-
-        <div class="bloco bloco-codigo">
-          <div class="codigo-topo"><span>database/transacao.js</span></div>
-<pre class="codigo"><code><span class="c">// corre tudo na mesma ligacao; se falhar, desfaz</span>
-<span class="k">async function</span> <span class="f">transacao</span>(funcao) {
-  <span class="k">let</span> con = <span class="k">await</span> conexao.<span class="f">getConnection</span>()
-  <span class="k">try</span> {
-    <span class="k">await</span> con.<span class="f">beginTransaction</span>()
-    <span class="k">let</span> resultado = <span class="k">await</span> <span class="f">funcao</span>(con)
-    <span class="k">await</span> con.<span class="f">commit</span>()
-    <span class="k">return</span> resultado
-  } <span class="k">catch</span> (erro) {
-    <span class="k">await</span> con.<span class="f">rollback</span>()
-    <span class="k">throw</span> erro
-  } <span class="k">finally</span> {
-    con.<span class="f">release</span>()
-  }
-}</code></pre>
-          <div class="bloco-texto">
-            <h5 data-en="No money errors">Vendas sem erros de dinheiro</h5>
-            <p data-en="Amounts are stored in cents and every sale runs in one transaction: either everything is saved, or nothing changes.">Os valores são guardados em cêntimos e cada venda corre numa transação: ou fica tudo gravado, ou nada muda.</p>
+      <div class="hero-dentro">
+        <div class="hero-texto">
+          <p class="terminal"><span class="ponto"></span>root@garciano:~#</p>
+          <h1 class="hero-nome">
+            <span class="linha"><span class="linha-dentro">Garciano</span></span>
+            <span class="linha"><span class="linha-dentro destaque">Tinany</span></span>
+          </h1>
+          <p class="digitacao"><span class="digitacao-fixo">: </span><span class="escrever" data-pt="Full Stack Developer|Next.js Developer|Node.js Developer|React Developer" data-en-lista="Full Stack Developer|Next.js Developer|Node.js Developer|React Developer">Full Stack Developer</span><i class="cursor" aria-hidden="true"></i></p>
+          <p class="hero-resumo" data-en="I build complete web systems, from the database to the screen people use every day. Clean code, real tests and projects that are online for anyone to try.">Construo sistemas web completos, da base de dados ao ecrã que as pessoas usam todos os dias. Código limpo, testes a sério e projetos online para qualquer pessoa experimentar.</p>
+          <p class="disponivel"><span class="ponto pulsar"></span><span data-en="Open to remote work">Disponível para trabalho remoto</span></p>
+          <div class="hero-botoes">
+            <a href="#projetos" class="botao botao-cheio magnetico"><span data-en="See projects">Ver projetos</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="https://github.com/devTinany" target="_blank" rel="noopener" class="botao botao-linha magnetico">GitHub
+              <span class="ico" style="-webkit-mask-image:url(img/icones/github.svg);mask-image:url(img/icones/github.svg)"></span>
+            </a>
+            <a href="https://www.linkedin.com/in/garciano-tinany-03b624430/" target="_blank" rel="noopener" class="botao botao-linha magnetico">LinkedIn
+              <span class="ico" style="-webkit-mask-image:url(img/icones/linkedin.svg);mask-image:url(img/icones/linkedin.svg)"></span>
+            </a>
           </div>
         </div>
 
-        <figure class="bloco bloco-vendas">
-          <div class="bloco-imagem"><img src="img/vendas.png" alt="" loading="lazy"></div>
-          <figcaption>
-            <h5 data-en="Fast checkout">Venda rápida no balcão</h5>
-            <p data-en="Search by name or barcode scanner, open register and invoices for the thermal printer.">Pesquisa por nome ou leitor de código de barras, caixa aberto e faturas para impressora térmica.</p>
-          </figcaption>
-        </figure>
-
-        <div class="bloco bloco-niveis">
-          <h5 data-en="Access by role">Acessos por nível</h5>
-          <ul class="niveis">
-            <li><b>Admin</b><span data-en="full access">acesso total</span></li>
-            <li><b data-en="Manager">Gerente</b><span data-en="products, sales and reports">produtos, vendas e relatórios</span></li>
-            <li><b data-en="Cashier">Caixa</b><span data-en="sales and register">vendas e caixa</span></li>
-            <li><b data-en="Operator">Operador</b><span data-en="basic lookups only">só consultas</span></li>
-          </ul>
-          <p data-en="JWT sessions that can be ended remotely and a limit on login attempts.">Sessões JWT que se podem terminar à distância e limite de tentativas no login.</p>
-        </div>
-
-        <figure class="bloco bloco-produtos">
-          <div class="bloco-imagem"><img src="img/produtos.png" alt="" loading="lazy"></div>
-          <figcaption>
-            <h5 data-en="Stock that warns">Stock que avisa</h5>
-            <p data-en="Price, stock and status for every product, with filters by category and supplier.">Preço, stock e estado de cada produto, com filtros por categoria e fornecedor.</p>
-          </figcaption>
-        </figure>
-
-        <div class="bloco bloco-modulos">
-          <h5 data-en="Built for a real store">Pensado para a loja</h5>
-          <ul class="chips">
-            <li data-en="Cash register">Caixa</li><li>Stock</li><li data-en="Customers">Clientes</li><li data-en="Orders">Encomendas</li>
-            <li data-en="Promotions">Promoções</li><li data-en="Suppliers">Fornecedores</li><li data-en="Reports">Relatórios</li>
-            <li data-en="Team chat">Chat da equipa</li><li data-en="Notifications">Notificações</li><li data-en="Automatic backups">Cópias automáticas</li>
-            <li data-en="VAT per product">IVA por produto</li><li data-en="Split payments">Pagamentos divididos</li>
-          </ul>
-          <p data-en="Interface in Portuguese, English and French.">Interface em português, inglês e francês.</p>
+        <div class="avatar">
+          <div class="avatar-orbita" aria-hidden="true">
+            <span class="orbita-ico" style="--a:0deg"><span class="ico" style="background:#61DAFB;-webkit-mask-image:url(img/icones/react.svg);mask-image:url(img/icones/react.svg)"></span></span>
+            <span class="orbita-ico" style="--a:90deg"><span class="ico" style="background:#5FA04E;-webkit-mask-image:url(img/icones/nodedotjs.svg);mask-image:url(img/icones/nodedotjs.svg)"></span></span>
+            <span class="orbita-ico" style="--a:180deg"><span class="ico" style="background:#5B9BD5;-webkit-mask-image:url(img/icones/mysql.svg);mask-image:url(img/icones/mysql.svg)"></span></span>
+            <span class="orbita-ico" style="--a:270deg"><span class="ico" style="background:#fff;-webkit-mask-image:url(img/icones/nextdotjs.svg);mask-image:url(img/icones/nextdotjs.svg)"></span></span>
+          </div>
+          <div class="avatar-foto">
+            <img src="img/garciano-avatar.webp" alt="Garciano Tinany" width="640" height="640" fetchpriority="high">
+          </div>
+          <p class="online"><span class="ponto"></span>ONLINE</p>
         </div>
       </div>
-    </section>
-
-    <!-- arquitetura -->
-    <section class="seccao" id="arquitetura">
-      <div class="seccao-cabeca">
-        <span class="seccao-num">02</span>
-        <h2 class="seccao-titulo revela" data-en="How it's <em>built</em>">Como está <em>montado</em></h2>
-      </div>
-      <p class="arq-intro" data-en="Each part runs on its own service, all of them on free plans. Every request goes through the API, which checks the session and the permission before touching the database.">Cada parte corre num serviço próprio, todos em planos gratuitos. Cada pedido passa pela API, que confirma a sessão e a permissão antes de tocar na base de dados.</p>
-
-      <div class="arq">
-        <div class="no" style="grid-area:a">
-          <span class="ico" style="-webkit-mask-image:url(img/icones/navegador.svg);mask-image:url(img/icones/navegador.svg)"></span>
-          <b data-en="Browser">Navegador</b>
-          <span data-en="Store staff, on PC or tablet">Equipa da loja, no PC ou tablet</span>
-        </div>
-        <div class="fio" style="grid-area:f1"><i></i><small>HTTPS</small></div>
-        <div class="no" style="grid-area:b">
-          <span class="ico" style="-webkit-mask-image:url(img/icones/nextdotjs.svg);mask-image:url(img/icones/nextdotjs.svg)"></span>
-          <b>Next.js</b>
-          <span data-en="React interface on Vercel">Interface React na Vercel</span>
-        </div>
-        <div class="fio" style="grid-area:f2"><i></i><small>REST + JWT</small></div>
-        <div class="no no-centro" style="grid-area:c">
-          <span class="ico" style="-webkit-mask-image:url(img/icones/express.svg);mask-image:url(img/icones/express.svg)"></span>
-          <b>Express API</b>
-          <span data-en="Node.js on Render">Node.js no Render</span>
-        </div>
-        <div class="fio" style="grid-area:f3"><i></i><small>SQL + SSL</small></div>
-        <div class="no" style="grid-area:d">
-          <span class="ico" style="-webkit-mask-image:url(img/icones/base.svg);mask-image:url(img/icones/base.svg)"></span>
-          <b>MySQL</b>
-          <span data-en="TiDB Cloud, 26 tables">TiDB Cloud, 26 tabelas</span>
-        </div>
-        <div class="fio fio-v" style="grid-area:f4"><i></i><small>API</small></div>
-        <div class="no no-lado" style="grid-area:e">
-          <span class="ico" style="-webkit-mask-image:url(img/icones/brevo.svg);mask-image:url(img/icones/brevo.svg)"></span>
-          <b>Brevo</b>
-          <span data-en="Password recovery emails">Emails de recuperação de senha</span>
-        </div>
-      </div>
-
-      <div class="arq-notas">
-        <div>
-          <h5 data-en="Demo that resets itself">Demonstração que se repõe</h5>
-          <p data-en="Every night the API reloads the demo data and shifts the dates so the last day is always today.">Todas as noites a API volta a carregar os dados de demonstração e acerta as datas para o último dia ser sempre hoje.</p>
-        </div>
-        <div>
-          <h5 data-en="Guest account with limits">Conta de visitante com limites</h5>
-          <p data-en="Anyone can log in and use the system, but can't change users, permissions or backups.">Qualquer pessoa entra e usa o sistema, mas não pode mudar utilizadores, permissões nem cópias de segurança.</p>
-        </div>
-        <div>
-          <h5 data-en="Email over HTTP">Email por HTTP</h5>
-          <p data-en="The free host blocks SMTP ports, so online emails go through the Brevo API; locally they still use SMTP.">O alojamento gratuito bloqueia as portas SMTP, por isso os emails online seguem pela API da Brevo; no computador continuam por SMTP.</p>
-        </div>
-      </div>
-
-      <!-- outros projetos -->
-      <div class="outros">
-        <h4 class="pequeno-titulo" data-en="Other projects">Outros projetos</h4>
-        <a class="outro" href="https://devtinany.github.io/solo-animes/" target="_blank" rel="noopener">
-          <span class="outro-num">02</span>
-          <span class="outro-nome">Solo Animes</span>
-          <span class="outro-tipo" data-en="HTML and CSS website">Site em HTML e CSS</span>
-          <svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg>
-        </a>
-        <a class="outro" href="https://github.com/devTinany/portfolio" target="_blank" rel="noopener" data-imagem="img/partilha.png">
-          <span class="outro-num">03</span>
-          <span class="outro-nome" data-en="This portfolio">Este portfólio</span>
-          <span class="outro-tipo" data-en="Three.js and GSAP">Three.js e GSAP</span>
-          <svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg>
-        </a>
-        <div class="outro-previa" aria-hidden="true"><img alt=""></div>
-      </div>
+      <a href="#sobre" class="descer" aria-label="Descer" data-en-aria="Scroll down"><span></span></a>
     </section>
 
     <!-- sobre -->
-    <section class="seccao sobre" id="sobre">
-      <div class="seccao-cabeca">
-        <span class="seccao-num">03</span>
-        <h2 class="seccao-titulo revela" data-en="About <em>me</em>">Sobre <em>mim</em></h2>
-      </div>
-      <div class="sobre-grelha">
-        <figure class="sobre-foto">
-          <img src="img/garciano.webp" alt="Garciano Tinany" loading="lazy">
-          <figcaption>Garciano Tinany &middot; Luanda</figcaption>
-        </figure>
-        <div class="sobre-texto">
-          <p class="sobre-grande revela-palavras" data-en="I like to understand how people work before I write code. A good system saves time for the person at the counter, not just for the person who wrote it.">
-            Gosto de perceber como as pessoas trabalham antes de escrever código. Um bom sistema
-            poupa tempo a quem está ao balcão, e não só a quem o programa.
-          </p>
-          <p data-en="I work on both sides: interfaces in Next.js and React, and APIs in Node.js and Express connected to MySQL. On Tinany Market I did everything, from the database design to putting it online, including permissions, reports and receipts.">
-            Trabalho dos dois lados: interfaces em Next.js e React, e APIs em Node.js e Express
-            ligadas a MySQL. No Tinany Market fiz tudo, do desenho da base de dados à publicação
-            online, passando pelas permissões, pelos relatórios e pelos recibos.
-          </p>
-          <p data-en="I'm looking for a remote team where I can keep learning and build products that people really use.">
-            Procuro uma equipa remota onde possa continuar a aprender e a construir produtos que
-            sejam usados a sério.
-          </p>
-
-          <ol class="percurso">
-            <li>
-              <span class="percurso-data">2023</span>
-              <div><b data-en="IPIL">Entro no IPIL</b><p data-en="Information Technology at the Instituto Politécnico Industrial de Luanda. Still studying.">Informática no Instituto Politécnico Industrial de Luanda. Ainda a estudar.</p></div>
-            </li>
-            <li>
-              <span class="percurso-data" data-en="Aug 2026">Ago 2026</span>
-              <div><b data-en="First line of Tinany Market">Primeira linha do Tinany Market</b><p data-en="A point of sale system, started from scratch.">Um sistema de ponto de venda, começado do zero.</p></div>
-            </li>
-            <li>
-              <span class="percurso-data" data-en="Dec 2026">Dez 2026</span>
-              <div><b data-en="Tinany Market goes live">Tinany Market online</b><p data-en="Open for anyone to try, at zero hosting cost.">Aberto para qualquer pessoa experimentar, sem custos de alojamento.</p></div>
-            </li>
-            <li class="agora">
-              <span class="percurso-data" data-en="Now">Agora</span>
-              <div><b data-en="Looking for a team">À procura de equipa</b><p data-en="Open to remote full stack roles.">Disponível para trabalho remoto em full stack.</p></div>
-            </li>
-          </ol>
+    <section class="seccao" id="sobre">
+      <div class="dentro">
+        <header class="cabeca">
+          <p class="etiqueta">[ 01 ] <span data-en="ABOUT">SOBRE</span></p>
+          <h2 class="titulo revela" data-en="Get to know a bit <span>about me</span>">Conhece um pouco <span>sobre mim</span></h2>
+        </header>
+        <div class="sobre">
+          <div class="sobre-texto revela">
+            <p data-en="I'm <strong>Garciano Tinany</strong>, a full stack developer. I work on both sides: interfaces in Next.js and React, and APIs in Node.js and Express connected to MySQL.">Sou o <strong>Garciano Tinany</strong>, desenvolvedor full stack. Trabalho dos dois lados: interfaces em Next.js e React, e APIs em Node.js e Express ligadas a MySQL.</p>
+            <p data-en="My main project is Tinany Market, a point of sale system for supermarkets. I did everything, from the database design to putting it online, with tests, security and Docker.">O meu projeto principal é o Tinany Market, um sistema de ponto de venda para supermercados. Fiz tudo, do desenho da base de dados à publicação online, com testes, segurança e Docker.</p>
+            <p data-en="Before writing code, I like to understand how people work. I'm looking for a remote team where I can keep learning and build products that are really used.">Antes de escrever código, gosto de perceber como as pessoas trabalham. Procuro uma equipa remota onde possa continuar a aprender e a construir produtos usados a sério.</p>
+          </div>
+          <div class="estatisticas revela">
+            <div class="cartao cartao-destaque">
+              <strong data-conta="198">198</strong>
+              <span data-en="automated tests<br>in Tinany Market">testes automáticos<br>no Tinany Market</span>
+            </div>
+            <div class="estatisticas-linha">
+              <div class="cartao"><strong class="numero-pequeno" data-conta="119">119</strong><small data-en="API ROUTES">ROTAS NA API</small></div>
+              <div class="cartao"><strong class="numero-pequeno" data-conta="28">28</strong><small data-en="TABLES">TABELAS</small></div>
+              <div class="cartao"><strong class="numero-pequeno" data-conta="3">3</strong><small data-en="LANGUAGES">LÍNGUAS</small></div>
+            </div>
+            <div class="estatisticas-linha duas">
+              <div class="cartao"><small data-en="SPECIALTY">ESPECIALIDADE</small><b>Full Stack</b></div>
+              <div class="cartao"><small data-en="WORK">TRABALHO</small><b data-en="Remote">Remoto</b></div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- stack -->
-    <section class="seccao" id="stack">
-      <div class="seccao-cabeca">
-        <span class="seccao-num">04</span>
-        <h2 class="seccao-titulo revela" data-en="What I <em>work with</em>">Com que <em>trabalho</em></h2>
+    <!-- tecnologias -->
+    <section class="seccao" id="tecnologias">
+      <div class="dentro">
+        <header class="cabeca">
+          <p class="etiqueta">[ 02 ] <span data-en="STACK">TECNOLOGIAS</span></p>
+          <h2 class="titulo revela" data-en="The stack I use<br><span>every day</span>">Stack que uso<br><span>no dia a dia</span></h2>
+        </header>
       </div>
-      <div class="stack" id="lista-stack"></div>
+      <div class="faixa" aria-hidden="true"><div class="faixa-trilho"></div></div>
+      <div class="dentro">
+        <ul class="tecnologias" id="lista-tec"></ul>
+      </div>
+    </section>
+
+    <!-- percurso -->
+    <section class="seccao" id="percurso">
+      <div class="dentro">
+        <header class="cabeca">
+          <p class="etiqueta">[ 03 ] <span data-en="JOURNEY">PERCURSO</span></p>
+          <h2 class="titulo revela" data-en="How I got<br><span>here</span>">Como cheguei<br><span>até aqui</span></h2>
+        </header>
+        <ol class="linha-tempo">
+          <li class="passo revela">
+            <span class="passo-data" data-en="Jun 2026">Jun 2026</span>
+            <div class="passo-cartao">
+              <h3 data-en="First line of Tinany Market">Primeira linha do Tinany Market</h3>
+              <p data-en="A point of sale system started from scratch: sales, stock, cash register, customers and reports.">Um sistema de ponto de venda começado do zero: vendas, stock, caixa, clientes e relatórios.</p>
+            </div>
+          </li>
+          <li class="passo revela">
+            <span class="passo-data" data-en="Dec 2026">Dez 2026</span>
+            <div class="passo-cartao">
+              <h3 data-en="Tinany Market 1.0">Tinany Market 1.0</h3>
+              <p data-en="Online for anyone to try, with 198 automated tests, a full security review, Docker and checks on every push.">Online para qualquer pessoa experimentar, com 198 testes automáticos, revisão de segurança, Docker e verificação a cada envio.</p>
+            </div>
+          </li>
+          <li class="passo passo-agora revela">
+            <span class="passo-data" data-en="Now">Agora</span>
+            <div class="passo-cartao">
+              <h3 data-en="Looking for a team">À procura de equipa</h3>
+              <p data-en="Open to remote full stack roles.">Disponível para trabalho remoto em full stack.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- projetos -->
+    <section class="seccao" id="projetos">
+      <div class="dentro">
+        <header class="cabeca">
+          <p class="etiqueta">[ 04 ] <span data-en="PROJECTS">PROJETOS</span></p>
+          <h2 class="titulo revela" data-en="Projects I<br><span>built</span>">Projetos que<br><span>desenvolvi</span></h2>
+        </header>
+        <div class="projetos">
+          <article class="projeto">
+            <div class="projeto-info">
+              <div class="projeto-cabeca">
+                <span class="projeto-num">01</span>
+                <ul class="tags"><li>Next.js</li><li>Node.js</li><li>MySQL</li><li>Docker</li></ul>
+              </div>
+              <h3>Tinany Market</h3>
+              <p data-en="Point of sale system for supermarkets: barcode sales, cash register, stock with forecasting, customers, reports and a dashboard that updates by itself. Use the visitor account to try it.">Sistema de ponto de venda para supermercados: vendas com leitor de código de barras, caixa, stock com previsão, clientes, relatórios e um painel que se atualiza sozinho. Entra com a conta de visita para experimentar.</p>
+              <div class="projeto-ligacoes">
+                <a href="https://tinany-market.vercel.app" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"/></svg><span data-en="Live site">Ver ao vivo</span></a>
+                <a href="https://github.com/devTinany/tinany-market" target="_blank" rel="noopener"><span class="ico" style="-webkit-mask-image:url(img/icones/github.svg);mask-image:url(img/icones/github.svg)"></span><span data-en="Code">Código</span></a>
+              </div>
+            </div>
+            <a class="projeto-imagem" href="https://tinany-market.vercel.app" target="_blank" rel="noopener"><img src="img/tinany-venda.webp" data-en-src="img/tinany-venda-en.webp" alt="Uma venda no Tinany Market, do carrinho ao painel" data-en-alt="A sale in Tinany Market, from the cart to the dashboard" width="960" height="600" loading="lazy"></a>
+          </article>
+
+          <article class="projeto">
+            <div class="projeto-info">
+              <div class="projeto-cabeca">
+                <span class="projeto-num">02</span>
+                <ul class="tags"><li>Express</li><li>JWT</li><li>Swagger</li><li>Jest</li></ul>
+              </div>
+              <h3 data-en="Tinany Market API">API do Tinany Market</h3>
+              <p data-en="REST API with 119 routes, permissions by role, audit log and sales that are never saved twice. Documented with Swagger and checked by 198 tests and CodeQL.">API REST com 119 rotas, permissões por nível, registo de auditoria e vendas que nunca ficam gravadas duas vezes. Documentada com Swagger e confirmada por 198 testes e pelo CodeQL.</p>
+              <div class="projeto-ligacoes">
+                <a href="https://tinany-market-api.onrender.com/docs" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"/></svg><span data-en="Docs">Documentação</span></a>
+                <a href="https://github.com/devTinany/tinany-market/tree/main/backend" target="_blank" rel="noopener"><span class="ico" style="-webkit-mask-image:url(img/icones/github.svg);mask-image:url(img/icones/github.svg)"></span><span data-en="Code">Código</span></a>
+              </div>
+            </div>
+            <a class="projeto-imagem" href="https://tinany-market-api.onrender.com/docs" target="_blank" rel="noopener"><img src="img/tinany-api.webp" data-en-src="img/tinany-api-en.webp" alt="Documentação da API do Tinany Market" data-en-alt="Tinany Market API documentation" width="880" height="550" loading="lazy"></a>
+          </article>
+
+          <article class="projeto">
+            <div class="projeto-info">
+              <div class="projeto-cabeca">
+                <span class="projeto-num">03</span>
+                <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
+              </div>
+              <h3>Solo Animes</h3>
+              <p data-en="Anime catalogue website with genres, favourites and a search, built to practise layout and responsive design.">Site de catálogo de animes com géneros, favoritos e pesquisa, feito para praticar layout e design responsivo.</p>
+              <div class="projeto-ligacoes">
+                <a href="https://devtinany.github.io/solo-animes/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"/></svg><span data-en="Live site">Ver ao vivo</span></a>
+                <a href="https://github.com/devTinany/solo-animes" target="_blank" rel="noopener"><span class="ico" style="-webkit-mask-image:url(img/icones/github.svg);mask-image:url(img/icones/github.svg)"></span><span data-en="Code">Código</span></a>
+              </div>
+            </div>
+            <a class="projeto-imagem" href="https://devtinany.github.io/solo-animes/" target="_blank" rel="noopener"><img src="img/solo-animes.webp" data-en-src="img/solo-animes-en.webp" alt="Página inicial do Solo Animes" data-en-alt="Solo Animes home page" width="880" height="550" loading="lazy"></a>
+          </article>
+        </div>
+      </div>
     </section>
 
     <!-- contacto -->
-    <section class="contacto" id="contacto">
-      <p class="contacto-etiqueta" data-en="Let's talk">Vamos conversar</p>
-      <h2 class="contacto-titulo">
-        <span class="linha" data-en="Have a project">Tens um projeto</span>
-        <span class="linha" data-en="or a <em>role</em>?">ou uma <em>vaga</em>?</span>
-      </h2>
-      <button class="contacto-email magnetico" type="button" data-email="devtinany@gmail.com">
-        <span class="contacto-email-texto">devtinany@gmail.com</span>
-        <span class="contacto-email-aviso" data-en="copy">copiar</span>
-      </button>
-      <div class="redes">
-        <a href="https://www.linkedin.com/in/garciano-tinany-03b624430/" target="_blank" rel="noopener" class="magnetico"><span class="ico" style="-webkit-mask-image:url(img/icones/linkedin.svg);mask-image:url(img/icones/linkedin.svg)"></span>LinkedIn</a>
-        <a href="https://github.com/devTinany" target="_blank" rel="noopener" class="magnetico"><span class="ico" style="-webkit-mask-image:url(img/icones/github.svg);mask-image:url(img/icones/github.svg)"></span>GitHub</a>
-        <a href="mailto:devtinany@gmail.com" class="magnetico"><span class="ico" style="-webkit-mask-image:url(img/icones/gmail.svg);mask-image:url(img/icones/gmail.svg)"></span>Email</a>
+    <section class="seccao contacto" id="contacto">
+      <div class="dentro">
+        <p class="etiqueta">[ 05 ] <span data-en="CONTACT">CONTACTO</span></p>
+        <h2 class="contacto-titulo revela" data-en="Shall we <span>build</span><br>something together?">Vamos <span>construir</span><br>algo juntos?</h2>
+        <p class="contacto-texto revela" data-en="Open to remote full stack roles and projects. I usually answer within a day.">Disponível para vagas remotas em full stack e para projetos. Costumo responder no mesmo dia.</p>
+        <div class="redes revela">
+          <button class="rede rede-email magnetico" type="button" data-email="devtinany@gmail.com">
+            <span class="ico" style="-webkit-mask-image:url(img/icones/gmail.svg);mask-image:url(img/icones/gmail.svg)"></span>
+            <b>Email</b>
+            <small class="rede-aviso" data-en="click to copy">carrega para copiar</small>
+          </button>
+          <a class="rede magnetico" href="https://www.linkedin.com/in/garciano-tinany-03b624430/" target="_blank" rel="noopener">
+            <span class="ico" style="-webkit-mask-image:url(img/icones/linkedin.svg);mask-image:url(img/icones/linkedin.svg)"></span>
+            <b>LinkedIn</b>
+            <small>Garciano Tinany</small>
+          </a>
+          <a class="rede magnetico" href="https://github.com/devTinany" target="_blank" rel="noopener">
+            <span class="ico" style="-webkit-mask-image:url(img/icones/github.svg);mask-image:url(img/icones/github.svg)"></span>
+            <b>GitHub</b>
+            <small>devTinany</small>
+          </a>
+        </div>
       </div>
     </section>
   </main>
 
+  <a href="#inicio" class="subir" aria-label="Voltar ao topo" data-en-aria="Back to top">
+    <svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </a>
+
   <footer class="rodape">
-    <span>&copy; 2026 Garciano Tinany</span>
-    <span data-en="Handmade with Three.js and GSAP">Feito à mão com Three.js e GSAP</span>
-    <a href="#inicio" data-en="Back to top &uarr;">Voltar ao topo &uarr;</a>
+    <div class="dentro rodape-dentro">
+      <p>&copy; 2026 Garciano Tinany · <span data-en="Handmade with Three.js and GSAP">Feito à mão com Three.js e GSAP</span></p>
+      <p class="rodape-marca"><span>&lt;/&gt;</span> GARCIANOTINANY</p>
+    </div>
   </footer>
 
   <script src="js/idioma.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
   <script type="module" src="js/cena.js"></script>
   <script src="js/animacoes.js"></script>
