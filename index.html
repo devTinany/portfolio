@@ -29,7 +29,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/estilo.css">
+  <link rel="stylesheet" href="css/estilo.css?v=20261223e">
+  <noscript><style>.abertura { display: none; } .espera { opacity: 1; }</style></noscript>
 
   <script type="importmap">
     { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js" } }
@@ -37,9 +38,83 @@
 </head>
 <body>
 
+  <!-- abertura: o avatar a tomar cafe ate o portatil lhe cair na cabeca -->
+  <div class="abertura">
+    <div class="ab-janela" aria-hidden="true" translate="no">
+      <div class="ab-barra"><i></i><i></i><i></i></div>
+      <p class="ab-linha"><span class="ab-texto">root@garcianotinany:~/portfolio#</span><b class="ab-cursor"></b></p>
+    </div>
+    <div class="ab-cena">
+      <svg class="ab-palco" viewBox="-40 -95 240 245" aria-hidden="true">
+      <defs><clipPath id="ab-cara"><path d="M46 60 C46 28 114 28 114 60 C114 90 100 108 80 108 C60 108 46 90 46 60 Z"/></clipPath></defs>
+      <g class="ab-cafe-vapor" fill="none" stroke="#d9e4dc" stroke-width="2.2" opacity="0">
+        <path class="ab-vapor" d="M104 70 q-4 -6 0 -12 q4 -6 0 -12"/>
+        <path class="ab-vapor" d="M112 68 q-4 -6 0 -12 q4 -6 0 -12"/>
+        <path class="ab-vapor" d="M120 70 q-4 -6 0 -12 q4 -6 0 -12"/>
+      </g>
+      <g class="ab-corpo">
+        <g class="ab-cabeca">
+                <path d="M47 62 C38 58 37 74 47 78" fill="#7a4a2e"/>
+                <path d="M113 62 C122 58 123 74 113 78" fill="#7a4a2e"/>
+                <path d="M46 60 C46 28 114 28 114 60 C114 90 100 108 80 108 C60 108 46 90 46 60 Z" fill="#7a4a2e"/>
+                <g class="ab-cabelo">
+                  <g fill="#1c1511" stroke="none"><circle cx="108.6" cy="25.5" r="5.5"/><circle cx="103.3" cy="20.3" r="5.5"/><circle cx="96.5" cy="16.3" r="5.5"/><circle cx="88.5" cy="13.9" r="5.5"/><circle cx="80.0" cy="13.0" r="5.5"/><circle cx="71.5" cy="13.9" r="5.5"/><circle cx="63.5" cy="16.3" r="5.5"/><circle cx="56.7" cy="20.3" r="5.5"/><circle cx="51.4" cy="25.5" r="5.5"/><path d="M46 62 C42 40 52 16 80 14 C108 16 118 40 114 62 L111 62 C110 52 108 46 103 44 L57 44 C52 46 50 52 49 62 Z"/></g>
+                  <g fill="none" stroke="#3b2f27" stroke-width="1.3"><path d="M69.7 17.0 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M75.6 16.9 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M81.7 16.2 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M88.8 17.7 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M61.4 22.6 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M67.0 22.2 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M74.4 21.7 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M80.1 21.1 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M84.7 21.4 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M92.5 21.9 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M97.4 22.2 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M59.1 27.8 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M65.7 26.6 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M72.4 26.2 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M76.8 27.5 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M82.0 27.0 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M87.6 27.3 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M95.8 27.1 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M102.1 26.6 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M51.0 32.9 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M55.9 32.3 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M60.7 32.4 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M68.4 33.0 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M75.0 31.6 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M79.7 32.3 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M84.6 31.9 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M91.0 31.2 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M96.7 32.5 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M102.9 31.5 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M109.7 32.7 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M51.7 36.9 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M59.1 37.8 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M66.0 37.7 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M70.3 36.8 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M76.6 37.8 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M84.4 36.3 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M88.0 36.5 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M94.2 37.0 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M101.3 36.5 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M105.5 36.8 a2.3 2.3 0 1 1 3.4 1.2"/></g>
+                </g>
+                <path d="M53 54 Q62 49 74 52" stroke-width="5"/>
+                <path d="M86 52 Q98 49 107 54" stroke-width="5"/>
+                <g class="ab-olho"><clipPath id="ab-olho-e"><ellipse cx="64" cy="64" rx="11" ry="9"/></clipPath><ellipse cx="64" cy="64" rx="11" ry="9" fill="#fbf8f0" stroke="none"/><g clip-path="url(#ab-olho-e)"><circle class="ab-pupila" cx="64" cy="67.5" r="4" fill="#1a0f08" stroke="none"/><g class="ab-palpebra"><rect x="51" y="50" width="26" height="11" fill="#7a4a2e" stroke="none"/><rect x="51" y="59.5" width="26" height="3.4" fill="#1a0f08" stroke="none"/></g></g><ellipse cx="64" cy="64" rx="11" ry="9" stroke-width="2.6"/></g>
+                <g class="ab-olho"><clipPath id="ab-olho-d"><ellipse cx="96" cy="64" rx="11" ry="9"/></clipPath><ellipse cx="96" cy="64" rx="11" ry="9" fill="#fbf8f0" stroke="none"/><g clip-path="url(#ab-olho-d)"><circle class="ab-pupila" cx="96" cy="67.5" r="4" fill="#1a0f08" stroke="none"/><g class="ab-palpebra"><rect x="83" y="50" width="26" height="11" fill="#7a4a2e" stroke="none"/><rect x="83" y="59.5" width="26" height="3.4" fill="#1a0f08" stroke="none"/></g></g><ellipse cx="96" cy="64" rx="11" ry="9" stroke-width="2.6"/></g>
+                <path class="ab-olho-fechado ab-olho-fechado-e" d="M54 64 Q64 70 74 64" stroke-width="3"/><path class="ab-olho-fechado ab-olho-fechado-d" d="M86 64 Q96 70 106 64" stroke-width="3"/>
+                <path d="M82 70 Q75 78 80 81"/>
+                <g class="ab-bigode" stroke-width="1.8"><path d="M70 88 L68.5 92"/><path d="M73.5 87.5 L72.0 91.5"/><path d="M77 87 L75.8 91"/><path d="M83 87 L84.2 91"/><path d="M86.5 87.5 L88.0 91.5"/><path d="M90 88 L91.5 92"/></g>
+                <path d="M73 96 Q80 99 87 96"/>
+                <ellipse class="ab-luz" cx="80" cy="108" rx="46" ry="26" fill="#a7f432" stroke="none" clip-path="url(#ab-cara)"/>
+              </g>
+      </g>
+      <g class="ab-estrelas" fill="#ffe066" stroke="none" opacity="0">
+        <path d="M0 -6 L1.6 -1.6 6 0 1.6 1.6 0 6 -1.6 1.6 -6 0 -1.6 -1.6 Z" transform="translate(40 4)"/><path d="M0 -6 L1.6 -1.6 6 0 1.6 1.6 0 6 -1.6 1.6 -6 0 -1.6 -1.6 Z" transform="translate(80 -10)"/><path d="M0 -6 L1.6 -1.6 6 0 1.6 1.6 0 6 -1.6 1.6 -6 0 -1.6 -1.6 Z" transform="translate(120 4)"/>
+      </g>
+      <g class="ab-caneca">
+        <path d="M120 86 q12 0 12 9 q0 9 -12 9" stroke-width="3"/>
+        <rect x="98" y="80" width="24" height="28" rx="4" fill="#eef1ea"/>
+        <rect x="98" y="90" width="24" height="4" fill="#a7f432" stroke="none"/>
+        <ellipse cx="110" cy="80" rx="12" ry="2.5" fill="#4a2c18"/>
+        <ellipse cx="128" cy="101" rx="10" ry="7" fill="#7a4a2e"/>
+        <path d="M124 98 Q128 101 132 98" stroke-width="2"/>
+      </g>
+      <g class="ab-fechado">
+        <rect x="50" y="2" width="60" height="10" rx="3" fill="#1d2622"/>
+        <circle cx="80" cy="7" r="2" fill="#a7f432" stroke="none"/>
+      </g>
+      <g class="ab-aberto">
+        <rect x="36" y="100" width="88" height="40" rx="5" fill="#1d2622"/>
+        <path d="M40 104 H120" stroke="#33413a" stroke-width="2"/>
+        <g class="ab-logo" stroke="#a7f432" stroke-width="3">
+          <path d="M72 114 L66 120 L72 126"/><path d="M83 113 L77 127"/><path d="M88 114 L94 120 L88 126"/>
+        </g>
+        <path d="M22 140 H138 L144 146 H16 Z" fill="#55655c"/>
+      </g>
+      <g class="ab-mao ab-mao-e"><ellipse cx="34" cy="134" rx="12" ry="8" fill="#7a4a2e"/><path d="M28 131 Q33 135 38 131" stroke-width="2"/></g>
+      <g class="ab-mao ab-mao-d"><ellipse cx="126" cy="134" rx="12" ry="8" fill="#7a4a2e"/><path d="M122 131 Q127 135 132 131" stroke-width="2"/></g>
+      <g class="ab-pergunta" opacity="0">
+        <text x="128" y="10" font-size="40" font-weight="800" fill="#e8f0ea" stroke="#0a0f0d" stroke-width="3" paint-order="stroke" font-family="Inter, sans-serif">?</text>
+      </g>
+      <g class="ab-lampada" opacity="0">
+        <g stroke="#ffe066" stroke-width="2.5"><path d="M80 -62 v-8"/><path d="M60 -54 l-6 -6"/><path d="M100 -54 l6 -6"/><path d="M54 -36 h-8"/><path d="M106 -36 h8"/></g>
+        <circle cx="80" cy="-36" r="14" fill="#ffe066"/>
+        <path d="M75 -30 q5 -6 10 0" stroke="#b8860b" stroke-width="1.8"/>
+        <rect x="73" y="-22" width="14" height="9" rx="2" fill="#9aa59f"/>
+      </g>
+    </svg>
+      <p class="balao ab-balao"></p>
+    </div>
+    <button class="ab-saltar" type="button" data-en="Skip">Saltar</button>
+  </div>
+
   <header class="topo">
     <div class="topo-dentro">
-      <a href="#inicio" class="marca" aria-label="Início" data-en-aria="Home">
+      <a href="#inicio" translate="no" class="marca" aria-label="Início" data-en-aria="Home">
         <span class="marca-codigo">&lt;/&gt;</span>
         <span>Garciano<b>Tinany</b></span>
         <span class="marca-caminho" aria-hidden="true">~/<span class="caminho-nome">inicio</span></span>
@@ -68,43 +143,16 @@
       <canvas class="cena" aria-hidden="true"></canvas>
       <div class="hero-dentro">
         <div class="hero-texto">
-          <!-- o meu avatar a escrever o terminal -->
-          <div class="terminal-bloco">
-            <svg class="digitador" viewBox="0 0 160 150" width="150" height="141" aria-hidden="true">
-              <defs><clipPath id="dig-cara"><path d="M46 60 C46 28 114 28 114 60 C114 90 100 108 80 108 C60 108 46 90 46 60 Z"/></clipPath></defs>
-              <g class="dig-cabeca">
-                <path d="M47 62 C38 58 37 74 47 78" fill="#7a4a2e"/>
-                <path d="M113 62 C122 58 123 74 113 78" fill="#7a4a2e"/>
-                <path d="M46 60 C46 28 114 28 114 60 C114 90 100 108 80 108 C60 108 46 90 46 60 Z" fill="#7a4a2e"/>
-                <g class="dig-cabelo">
-                  <g fill="#1c1511" stroke="none"><circle cx="108.6" cy="25.5" r="5.5"/><circle cx="103.3" cy="20.3" r="5.5"/><circle cx="96.5" cy="16.3" r="5.5"/><circle cx="88.5" cy="13.9" r="5.5"/><circle cx="80.0" cy="13.0" r="5.5"/><circle cx="71.5" cy="13.9" r="5.5"/><circle cx="63.5" cy="16.3" r="5.5"/><circle cx="56.7" cy="20.3" r="5.5"/><circle cx="51.4" cy="25.5" r="5.5"/><path d="M46 62 C42 40 52 16 80 14 C108 16 118 40 114 62 L111 62 C110 52 108 46 103 44 L57 44 C52 46 50 52 49 62 Z"/></g>
-                  <g fill="none" stroke="#3b2f27" stroke-width="1.3"><path d="M69.7 17.0 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M75.6 16.9 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M81.7 16.2 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M88.8 17.7 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M61.4 22.6 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M67.0 22.2 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M74.4 21.7 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M80.1 21.1 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M84.7 21.4 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M92.5 21.9 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M97.4 22.2 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M59.1 27.8 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M65.7 26.6 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M72.4 26.2 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M76.8 27.5 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M82.0 27.0 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M87.6 27.3 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M95.8 27.1 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M102.1 26.6 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M51.0 32.9 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M55.9 32.3 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M60.7 32.4 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M68.4 33.0 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M75.0 31.6 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M79.7 32.3 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M84.6 31.9 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M91.0 31.2 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M96.7 32.5 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M102.9 31.5 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M109.7 32.7 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M51.7 36.9 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M59.1 37.8 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M66.0 37.7 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M70.3 36.8 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M76.6 37.8 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M84.4 36.3 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M88.0 36.5 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M94.2 37.0 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M101.3 36.5 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M105.5 36.8 a2.3 2.3 0 1 1 3.4 1.2"/></g>
-                </g>
-                <path d="M53 54 Q62 49 74 52" stroke-width="5"/>
-                <path d="M86 52 Q98 49 107 54" stroke-width="5"/>
-                <g class="dig-olho"><clipPath id="dig-olho-e"><ellipse cx="64" cy="64" rx="11" ry="9"/></clipPath><ellipse cx="64" cy="64" rx="11" ry="9" fill="#fbf8f0" stroke="none"/><g clip-path="url(#dig-olho-e)"><circle class="dig-pupila" cx="64" cy="67.5" r="4" fill="#1a0f08" stroke="none"/><g class="dig-palpebra"><rect x="51" y="50" width="26" height="11" fill="#7a4a2e" stroke="none"/><rect x="51" y="59.5" width="26" height="3.4" fill="#1a0f08" stroke="none"/></g></g><ellipse cx="64" cy="64" rx="11" ry="9" stroke-width="2.6"/></g>
-                <g class="dig-olho"><clipPath id="dig-olho-d"><ellipse cx="96" cy="64" rx="11" ry="9"/></clipPath><ellipse cx="96" cy="64" rx="11" ry="9" fill="#fbf8f0" stroke="none"/><g clip-path="url(#dig-olho-d)"><circle class="dig-pupila" cx="96" cy="67.5" r="4" fill="#1a0f08" stroke="none"/><g class="dig-palpebra"><rect x="83" y="50" width="26" height="11" fill="#7a4a2e" stroke="none"/><rect x="83" y="59.5" width="26" height="3.4" fill="#1a0f08" stroke="none"/></g></g><ellipse cx="96" cy="64" rx="11" ry="9" stroke-width="2.6"/></g>
-                <path d="M82 70 Q75 78 80 81"/>
-                <g class="dig-bigode" stroke-width="1.8"><path d="M70 88 L68.5 92"/><path d="M73.5 87.5 L72.0 91.5"/><path d="M77 87 L75.8 91"/><path d="M83 87 L84.2 91"/><path d="M86.5 87.5 L88.0 91.5"/><path d="M90 88 L91.5 92"/></g>
-                <path d="M73 96 Q80 99 87 96"/>
-                <ellipse class="dig-luz" cx="80" cy="108" rx="46" ry="26" fill="#a7f432" stroke="none" clip-path="url(#dig-cara)"/>
-              </g>
-              <rect x="36" y="100" width="88" height="40" rx="5" fill="#1d2622"/>
-              <path d="M40 104 H120" stroke="#33413a" stroke-width="2"/>
-              <g class="dig-logo" stroke="#a7f432" stroke-width="3">
-                <path d="M72 114 L66 120 L72 126"/><path d="M83 113 L77 127"/><path d="M88 114 L94 120 L88 126"/>
-              </g>
-              <path d="M22 140 H138 L144 146 H16 Z" fill="#55655c"/>
-              <g class="dig-mao dig-mao-e"><ellipse cx="34" cy="134" rx="12" ry="8" fill="#7a4a2e"/><path d="M28 131 Q33 135 38 131" stroke-width="2"/></g>
-              <g class="dig-mao dig-mao-d"><ellipse cx="126" cy="134" rx="12" ry="8" fill="#7a4a2e"/><path d="M122 131 Q127 135 132 131" stroke-width="2"/></g>
-            </svg>
-            <p class="terminal" aria-label="root@garciano:~#"><span class="ponto"></span><span class="terminal-texto" aria-hidden="true">root@garciano:~#</span><i class="terminal-cursor" aria-hidden="true"></i></p>
+          <!-- o avatar escreve o caminho, apresenta o inicio e fica a falar dele -->
+          <div class="conversa" data-seccao="inicio" aria-hidden="true" translate="no">
+            <div class="conversa-avatar"></div>
+            <p class="conversa-linha"><span class="conversa-texto">root@garcianotinany:~/inicio#</span><b class="conversa-cursor"></b></p>
           </div>
           <h1 class="hero-nome">
             <span class="linha"><span class="linha-dentro">Garciano</span></span>
             <span class="linha"><span class="linha-dentro destaque">Tinany</span></span>
           </h1>
-          <p class="digitacao"><span class="digitacao-fixo">: </span><span class="escrever" data-pt="Full Stack Developer|Next.js Developer|Node.js Developer|React Developer" data-en-lista="Full Stack Developer|Next.js Developer|Node.js Developer|React Developer">Full Stack Developer</span><i class="cursor" aria-hidden="true"></i></p>
+          <p class="digitacao" translate="no"><span class="digitacao-fixo">: </span><span class="escrever" data-pt="Full Stack Developer|Next.js Developer|Node.js Developer|React Developer" data-en-lista="Full Stack Developer|Next.js Developer|Node.js Developer|React Developer">Full Stack Developer</span><i class="cursor" aria-hidden="true"></i></p>
           <p class="hero-resumo" data-en="I build complete web systems, from the database to the screen people use every day. Clean code, real tests and projects that are online for anyone to try.">Construo sistemas web completos, da base de dados ao ecrã que as pessoas usam todos os dias. Código limpo, testes a sério e projetos online para qualquer pessoa experimentar.</p>
           <p class="disponivel"><span class="ponto pulsar"></span><span data-en="Open to remote work">Disponível para trabalho remoto</span></p>
           <div class="hero-botoes">
@@ -140,16 +188,65 @@
     <section class="seccao" id="sobre">
       <div class="dentro">
         <header class="cabeca">
-          <p class="etiqueta">[ 01 ] <span data-en="ABOUT">SOBRE</span></p>
-          <h2 class="titulo revela" data-en="Get to know a bit <span>about me</span>">Conhece um pouco <span>sobre mim</span></h2>
+          <!-- o avatar apresenta a seccao e fica a falar dela enquanto bebe cafe; e o modelo dos outros -->
+          <div class="conversa" data-seccao="sobre" aria-hidden="true" translate="no">
+            <div class="conversa-avatar">
+              <svg class="so-avatar" viewBox="0 -4 170 152" aria-hidden="true">
+                <defs><clipPath id="so-cara"><path d="M46 60 C46 28 114 28 114 60 C114 90 100 108 80 108 C60 108 46 90 46 60 Z"/></clipPath></defs>
+                <g class="so-cabeca">
+                <path d="M47 62 C38 58 37 74 47 78" fill="#7a4a2e"/>
+                <path d="M113 62 C122 58 123 74 113 78" fill="#7a4a2e"/>
+                <path d="M46 60 C46 28 114 28 114 60 C114 90 100 108 80 108 C60 108 46 90 46 60 Z" fill="#7a4a2e"/>
+                <g class="so-cabelo">
+                  <g fill="#1c1511" stroke="none"><circle cx="108.6" cy="25.5" r="5.5"/><circle cx="103.3" cy="20.3" r="5.5"/><circle cx="96.5" cy="16.3" r="5.5"/><circle cx="88.5" cy="13.9" r="5.5"/><circle cx="80.0" cy="13.0" r="5.5"/><circle cx="71.5" cy="13.9" r="5.5"/><circle cx="63.5" cy="16.3" r="5.5"/><circle cx="56.7" cy="20.3" r="5.5"/><circle cx="51.4" cy="25.5" r="5.5"/><path d="M46 62 C42 40 52 16 80 14 C108 16 118 40 114 62 L111 62 C110 52 108 46 103 44 L57 44 C52 46 50 52 49 62 Z"/></g>
+                  <g fill="none" stroke="#3b2f27" stroke-width="1.3"><path d="M69.7 17.0 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M75.6 16.9 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M81.7 16.2 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M88.8 17.7 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M61.4 22.6 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M67.0 22.2 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M74.4 21.7 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M80.1 21.1 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M84.7 21.4 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M92.5 21.9 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M97.4 22.2 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M59.1 27.8 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M65.7 26.6 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M72.4 26.2 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M76.8 27.5 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M82.0 27.0 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M87.6 27.3 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M95.8 27.1 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M102.1 26.6 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M51.0 32.9 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M55.9 32.3 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M60.7 32.4 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M68.4 33.0 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M75.0 31.6 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M79.7 32.3 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M84.6 31.9 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M91.0 31.2 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M96.7 32.5 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M102.9 31.5 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M109.7 32.7 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M51.7 36.9 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M59.1 37.8 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M66.0 37.7 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M70.3 36.8 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M76.6 37.8 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M84.4 36.3 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M88.0 36.5 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M94.2 37.0 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M101.3 36.5 a2.3 2.3 0 1 1 3.4 1.2"/><path d="M105.5 36.8 a2.3 2.3 0 1 1 3.4 1.2"/></g>
+                </g>
+                <path class="so-sobr so-sobr-e" d="M53 54 Q62 49 74 52" stroke-width="5"/>
+                <path class="so-sobr so-sobr-d" d="M86 52 Q98 49 107 54" stroke-width="5"/>
+                <g class="so-olho"><clipPath id="so-olho-e"><ellipse cx="64" cy="64" rx="11" ry="9"/></clipPath><ellipse cx="64" cy="64" rx="11" ry="9" fill="#fbf8f0" stroke="none"/><g clip-path="url(#so-olho-e)"><circle class="so-pupila" cx="64" cy="67.5" r="4" fill="#1a0f08" stroke="none"/><g class="so-palpebra"><rect x="51" y="50" width="26" height="11" fill="#7a4a2e" stroke="none"/><rect x="51" y="59.5" width="26" height="3.4" fill="#1a0f08" stroke="none"/></g></g><ellipse cx="64" cy="64" rx="11" ry="9" stroke-width="2.6"/></g>
+                <g class="so-olho so-olho-dir"><clipPath id="so-olho-d"><ellipse cx="96" cy="64" rx="11" ry="9"/></clipPath><ellipse cx="96" cy="64" rx="11" ry="9" fill="#fbf8f0" stroke="none"/><g clip-path="url(#so-olho-d)"><circle class="so-pupila" cx="96" cy="67.5" r="4" fill="#1a0f08" stroke="none"/><g class="so-palpebra"><rect x="83" y="50" width="26" height="11" fill="#7a4a2e" stroke="none"/><rect x="83" y="59.5" width="26" height="3.4" fill="#1a0f08" stroke="none"/></g></g><ellipse cx="96" cy="64" rx="11" ry="9" stroke-width="2.6"/></g>
+                <path class="so-fechado so-fechado-e" d="M54 64 Q64 70 74 64" stroke-width="3"/><path class="so-fechado so-fechado-d" d="M86 64 Q96 70 106 64" stroke-width="3"/>
+                <path d="M82 70 Q75 78 80 81"/>
+                <g class="so-bigode" stroke-width="1.8"><path d="M70 88 L68.5 92"/><path d="M73.5 87.5 L72.0 91.5"/><path d="M77 87 L75.8 91"/><path d="M83 87 L84.2 91"/><path d="M86.5 87.5 L88.0 91.5"/><path d="M90 88 L91.5 92"/></g>
+                <g class="so-bocas"><path class="so-boca so-boca-normal" d="M73 96 Q80 99 87 96"/><path class="so-boca so-boca-alegre" d="M70 93 Q80 106 90 93 Z" fill="#3b1a10"/><path class="so-boca so-boca-lado" d="M74 97 Q83 99 89 92"/><path class="so-boca so-boca-pensar" d="M76 97 Q80 96 85 98"/><ellipse class="so-boca so-boca-aberta" cx="80" cy="97" rx="6" ry="6" fill="#3b1a10"/></g>
+                <ellipse class="so-luz" cx="80" cy="108" rx="46" ry="26" fill="#a7f432" stroke="none" clip-path="url(#so-cara)"/>
+              </g>
+                <g class="so-portatil">
+                  <rect x="36" y="100" width="88" height="40" rx="5" fill="#1d2622"/>
+                  <path d="M40 104 H120" stroke="#33413a" stroke-width="2"/>
+                  <g class="so-logo" stroke="#a7f432" stroke-width="3"><path d="M72 114 L66 120 L72 126"/><path d="M83 113 L77 127"/><path d="M88 114 L94 120 L88 126"/></g>
+                  <path d="M22 140 H138 L144 146 H16 Z" fill="#55655c"/>
+                  <g class="so-mao so-mao-e"><ellipse cx="34" cy="134" rx="12" ry="8" fill="#7a4a2e"/><path d="M28 131 Q33 135 38 131" stroke-width="2"/></g>
+                  <g class="so-mao so-mao-d"><ellipse cx="126" cy="134" rx="12" ry="8" fill="#7a4a2e"/><path d="M122 131 Q127 135 132 131" stroke-width="2"/></g>
+                </g>
+                <g class="so-cafe">
+                  <g class="so-vapor-grupo" fill="none" stroke="#d9e4dc" stroke-width="2.2">
+                    <path class="so-vapor" d="M101 104 q-4 -6 0 -12 q4 -6 0 -12"/>
+                    <path class="so-vapor" d="M109 102 q-4 -6 0 -12 q4 -6 0 -12"/>
+                    <path class="so-vapor" d="M117 104 q-4 -6 0 -12 q4 -6 0 -12"/>
+                  </g>
+                  <path d="M118 115 q11 0 11 8 q0 8 -11 8" stroke-width="3"/>
+                  <rect x="96" y="108" width="24" height="28" rx="4" fill="#eef1ea"/>
+                  <rect x="96" y="118" width="24" height="4" fill="#a7f432" stroke="none"/>
+                  <ellipse cx="108" cy="108" rx="12" ry="2.5" fill="#4a2c18"/>
+                  <ellipse cx="126" cy="129" rx="10" ry="7" fill="#7a4a2e"/>
+                  <path d="M122 126 Q126 129 130 126" stroke-width="2"/>
+                </g>
+              </svg>
+              <p class="balao"></p>
+            </div>
+            <p class="conversa-linha"><span class="conversa-texto">root@garcianotinany:~/sobre#</span><b class="conversa-cursor"></b></p>
+          </div>
+          <p class="etiqueta espera">[ 01 ] <span data-en="ABOUT">SOBRE</span></p>
+          <h2 class="titulo espera" data-en="Get to know a bit <span>about me</span>">Conhece um pouco <span>sobre mim</span></h2>
         </header>
         <div class="sobre">
-          <div class="sobre-texto revela">
+          <div class="sobre-texto espera">
             <p data-en="I'm <strong>Garciano Tinany</strong>, a full stack developer. I work on both sides: interfaces in Next.js and React, and APIs in Node.js and Express connected to MySQL.">Sou o <strong>Garciano Tinany</strong>, desenvolvedor full stack. Trabalho dos dois lados: interfaces em Next.js e React, e APIs em Node.js e Express ligadas a MySQL.</p>
             <p data-en="My main project is Tinany Market, a point of sale system for supermarkets. I did everything, from the database design to putting it online, with tests, security and Docker.">O meu projeto principal é o Tinany Market, um sistema de ponto de venda para supermercados. Fiz tudo, do desenho da base de dados à publicação online, com testes, segurança e Docker.</p>
             <p data-en="Before writing code, I like to understand how people work. I'm looking for a remote team where I can keep learning and build products that are really used.">Antes de escrever código, gosto de perceber como as pessoas trabalham. Procuro uma equipa remota onde possa continuar a aprender e a construir produtos usados a sério.</p>
           </div>
-          <div class="estatisticas revela">
+          <div class="estatisticas espera">
             <div class="cartao cartao-destaque">
               <strong data-conta="198">198</strong>
               <span data-en="automated tests<br>in Tinany Market">testes automáticos<br>no Tinany Market</span>
@@ -172,13 +269,17 @@
     <section class="seccao" id="tecnologias">
       <div class="dentro">
         <header class="cabeca">
-          <p class="etiqueta">[ 02 ] <span data-en="STACK">TECNOLOGIAS</span></p>
-          <h2 class="titulo revela" data-en="The stack I use<br><span>every day</span>">Stack que uso<br><span>no dia a dia</span></h2>
+          <div class="conversa" data-seccao="tecnologias" aria-hidden="true" translate="no">
+            <div class="conversa-avatar"></div>
+            <p class="conversa-linha"><span class="conversa-texto">root@garcianotinany:~/tecnologias#</span><b class="conversa-cursor"></b></p>
+          </div>
+          <p class="etiqueta espera">[ 02 ] <span data-en="STACK">TECNOLOGIAS</span></p>
+          <h2 class="titulo espera" data-en="The stack I use<br><span>every day</span>">Stack que uso<br><span>no dia a dia</span></h2>
         </header>
       </div>
-      <div class="faixa" aria-hidden="true"><div class="faixa-trilho"></div></div>
+      <div class="faixa espera" aria-hidden="true"><div class="faixa-trilho"></div></div>
       <div class="dentro">
-        <ul class="tecnologias" id="lista-tec"></ul>
+        <ul class="tecnologias espera" id="lista-tec"></ul>
       </div>
     </section>
 
@@ -186,25 +287,29 @@
     <section class="seccao" id="percurso">
       <div class="dentro">
         <header class="cabeca">
-          <p class="etiqueta">[ 03 ] <span data-en="JOURNEY">PERCURSO</span></p>
-          <h2 class="titulo revela" data-en="How I got<br><span>here</span>">Como cheguei<br><span>até aqui</span></h2>
+          <div class="conversa" data-seccao="percurso" aria-hidden="true" translate="no">
+            <div class="conversa-avatar"></div>
+            <p class="conversa-linha"><span class="conversa-texto">root@garcianotinany:~/percurso#</span><b class="conversa-cursor"></b></p>
+          </div>
+          <p class="etiqueta espera">[ 03 ] <span data-en="JOURNEY">PERCURSO</span></p>
+          <h2 class="titulo espera" data-en="How I got<br><span>here</span>">Como cheguei<br><span>até aqui</span></h2>
         </header>
         <ol class="linha-tempo">
-          <li class="passo revela">
+          <li class="passo espera">
             <span class="passo-data" data-en="Jun 2026">Jun 2026</span>
             <div class="passo-cartao">
               <h3 data-en="First line of Tinany Market">Primeira linha do Tinany Market</h3>
               <p data-en="A point of sale system started from scratch: sales, stock, cash register, customers and reports.">Um sistema de ponto de venda começado do zero: vendas, stock, caixa, clientes e relatórios.</p>
             </div>
           </li>
-          <li class="passo revela">
+          <li class="passo espera">
             <span class="passo-data" data-en="Dec 2026">Dez 2026</span>
             <div class="passo-cartao">
               <h3 data-en="Tinany Market 1.0">Tinany Market 1.0</h3>
               <p data-en="Online for anyone to try, with 198 automated tests, a full security review, Docker and checks on every push.">Online para qualquer pessoa experimentar, com 198 testes automáticos, revisão de segurança, Docker e verificação a cada envio.</p>
             </div>
           </li>
-          <li class="passo passo-agora revela">
+          <li class="passo passo-agora espera">
             <span class="passo-data" data-en="Now">Agora</span>
             <div class="passo-cartao">
               <h3 data-en="Looking for a team">À procura de equipa</h3>
@@ -219,10 +324,14 @@
     <section class="seccao" id="projetos">
       <div class="dentro">
         <header class="cabeca">
-          <p class="etiqueta">[ 04 ] <span data-en="PROJECTS">PROJETOS</span></p>
-          <h2 class="titulo revela" data-en="Projects I<br><span>built</span>">Projetos que<br><span>desenvolvi</span></h2>
+          <div class="conversa" data-seccao="projetos" aria-hidden="true" translate="no">
+            <div class="conversa-avatar"></div>
+            <p class="conversa-linha"><span class="conversa-texto">root@garcianotinany:~/projetos#</span><b class="conversa-cursor"></b></p>
+          </div>
+          <p class="etiqueta espera">[ 04 ] <span data-en="PROJECTS">PROJETOS</span></p>
+          <h2 class="titulo espera" data-en="Projects I<br><span>built</span>">Projetos que<br><span>desenvolvi</span></h2>
         </header>
-        <div class="projetos">
+        <div class="projetos espera">
           <article class="projeto">
             <div class="projeto-info">
               <div class="projeto-cabeca">
@@ -277,10 +386,14 @@
     <!-- contacto -->
     <section class="seccao contacto" id="contacto">
       <div class="dentro">
-        <p class="etiqueta">[ 05 ] <span data-en="CONTACT">CONTACTO</span></p>
-        <h2 class="contacto-titulo revela" data-en="Shall we <span>build</span><br>something together?">Vamos <span>construir</span><br>algo juntos?</h2>
-        <p class="contacto-texto revela" data-en="Open to remote full stack roles and projects. I usually answer within a day.">Disponível para vagas remotas em full stack e para projetos. Costumo responder no mesmo dia.</p>
-        <div class="redes revela">
+        <div class="conversa" data-seccao="contacto" aria-hidden="true" translate="no">
+          <div class="conversa-avatar"></div>
+          <p class="conversa-linha"><span class="conversa-texto">root@garcianotinany:~/contacto#</span><b class="conversa-cursor"></b></p>
+        </div>
+        <p class="etiqueta espera">[ 05 ] <span data-en="CONTACT">CONTACTO</span></p>
+        <h2 class="contacto-titulo espera" data-en="Shall we <span>build</span><br>something together?">Vamos <span>construir</span><br>algo juntos?</h2>
+        <p class="contacto-texto espera" data-en="Open to remote full stack roles and projects. I usually answer within a day.">Disponível para vagas remotas em full stack e para projetos. Costumo responder no mesmo dia.</p>
+        <div class="redes espera">
           <button class="rede rede-email magnetico" type="button" data-email="devtinany@gmail.com">
             <span class="ico" style="-webkit-mask-image:url(img/icones/gmail.svg);mask-image:url(img/icones/gmail.svg)"></span>
             <b>Email</b>
@@ -307,16 +420,17 @@
 
   <footer class="rodape">
     <div class="dentro rodape-dentro">
-      <p>&copy; 2026 Garciano Tinany · <span data-en="Handmade with Three.js and GSAP">Feito à mão com Three.js e GSAP</span></p>
+      <p>&copy; 2026 Garciano Tinany</p>
       <p class="rodape-marca"><span>&lt;/&gt;</span> GARCIANOTINANY</p>
     </div>
   </footer>
 
-  <script src="js/idioma.js"></script>
+  <script src="js/idioma.js?v=20261223e"></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
-  <script type="module" src="js/cena.js"></script>
-  <script src="js/animacoes.js"></script>
+  <script type="module" src="js/cena.js?v=20261223e"></script>
+  <script src="js/abertura.js?v=20261223e"></script>
+  <script src="js/animacoes.js?v=20261223e"></script>
 </body>
 </html>
