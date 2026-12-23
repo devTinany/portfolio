@@ -34,6 +34,8 @@
     }
   }
   const balao = caixa.querySelector(".ab-balao")
+  const dizer = (texto) => { balao.textContent = texto; balao.classList.add("visivel") }
+  const calar = () => balao.classList.remove("visivel")
 
   const palco = caixa.querySelector(".ab-palco")
   const q = (s) => palco.querySelectorAll(s)
@@ -86,14 +88,17 @@
     // ressalta e cai a frente dele
     .to(q(".ab-fechado"), { y: -38, x: 34, rotate: 25, duration: 0.3, ease: "power1.out" }, 2.65)
     .to(q(".ab-fechado"), { y: 118, x: 0, rotate: 0, duration: 0.7, ease: "bounce.out" }, 2.95)
+    // queixa-se da pancada
+    .call(() => dizer(en ? "I just wanted my coffee in peace..." : "Só queria um café em paz..."), null, 2.95)
+    .call(calar, null, 4.4)
 
     // coca a cabeca sem perceber nada
     .to(q(".ab-palpebra"), { scaleY: 1, duration: 0.2 }, 3.6)
     .to(q(".ab-mao-e"), { x: 14, y: -100, opacity: 1, duration: 0.4, ease: "power2.out" }, 3.7)
     .to(q(".ab-mao-e"), { rotate: 14, x: 18, duration: 0.12, yoyo: true, repeat: 9, ease: "sine.inOut", transformOrigin: "50% 50%" }, 4.1)
     .to(q(".ab-pupila"), { x: 2, y: -2, duration: 0.3 }, 3.8)
-    .fromTo(q(".ab-pergunta"), { opacity: 0, scale: 0, y: 10 }, { opacity: 1, scale: 1, y: 0, duration: 0.4, ease: "back.out(2.5)" }, 4.0)
-    .to(q(".ab-pergunta"), { rotate: 10, duration: 0.25, yoyo: true, repeat: 3, ease: "sine.inOut" }, 4.4)
+    .fromTo(q(".ab-pergunta"), { opacity: 0, scale: 0, y: 10 }, { opacity: 1, scale: 1, y: 0, duration: 0.4, ease: "back.out(2.5)" }, 4.5)
+    .to(q(".ab-pergunta"), { rotate: 10, duration: 0.2, yoyo: true, repeat: 1, ease: "sine.inOut" }, 4.9)
 
     // olha para o portatil e tem uma ideia
     .to(q(".ab-pergunta"), { opacity: 0, scale: 0.6, duration: 0.25 }, 5.4)
@@ -102,9 +107,9 @@
     .fromTo(q(".ab-lampada"), { opacity: 0, scale: 0.3, y: 12 }, { opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(2)" }, 5.9)
     .to(q(".ab-lampada"), { opacity: 0.45, duration: 0.07, yoyo: true, repeat: 3 }, 6.35)
     .to(q(".ab-palpebra"), { scaleY: 0.55, duration: 0.2 }, 5.9)
-    .call(() => { balao.textContent = en ? "I just wanted my coffee in peace!" : "Queria tomar o meu café em paz!"; balao.classList.add("visivel") }, null, 6.1)
-    // a frase fica tempo suficiente para se ler
-    .call(() => balao.classList.remove("visivel"), null, 8.4)
+    // tem a ideia e decide aproveitar o portatil
+    .call(() => dizer(en ? "Well, since it's here... let's code!" : "Já que caiu... vamos programar!"), null, 6.1)
+    .call(calar, null, 7.9)
 
     // pega no portatil, abre-o e comeca a escrever
     .to(q(".ab-lampada"), { opacity: 0, y: -10, duration: 0.35 }, 6.9)

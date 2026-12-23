@@ -6,7 +6,9 @@ const hero = document.querySelector(".hero")
 const parado = window.matchMedia("(prefers-reduced-motion: reduce)").matches
 
 const renderer = new THREE.WebGLRenderer({ canvas: tela, alpha: true, antialias: false, powerPreference: "low-power" })
-renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.5))
+// no telemovel desenha menos pontos e em resolucao normal, para nao pesar
+const pequeno = window.matchMedia("(max-width: 820px)").matches
+renderer.setPixelRatio(pequeno ? 1 : Math.min(window.devicePixelRatio, 1.5))
 
 const cena = new THREE.Scene()
 // camara sem perspetiva: assim a esfera nao se deforma longe do centro do ecra
@@ -30,7 +32,7 @@ function textura() {
 const ponto = textura()
 
 // esfera: pontos espalhados por igual (espiral de fibonacci)
-const total = 1400
+const total = pequeno ? 700 : 1400
 const posicoes = new Float32Array(total * 3)
 const dourado = Math.PI * (3 - Math.sqrt(5))
 for (let i = 0; i < total; i++) {
@@ -65,7 +67,7 @@ for (const [raio, inclinacao] of [[3.4, 1.2], [3.9, -0.5]]) {
 cena.add(grupo)
 
 // po pelo fundo todo
-const totalPo = 500
+const totalPo = pequeno ? 160 : 500
 const po = new Float32Array(totalPo * 3)
 for (let i = 0; i < totalPo; i++) {
   po[i * 3] = (Math.random() - 0.5) * 30

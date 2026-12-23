@@ -89,22 +89,6 @@ if (!parado) {
   inicioMostrado.then(() => setTimeout(passo, 2600))
 }
 
-// copiar o email
-const email = document.querySelector(".rede-email")
-const aviso = email.querySelector(".rede-aviso")
-const avisoOriginal = aviso.textContent
-email.addEventListener("click", async () => {
-  try {
-    await navigator.clipboard.writeText(email.dataset.email)
-  } catch {
-    location.href = "mailto:" + email.dataset.email
-    return
-  }
-  aviso.textContent = window.lingua === "en" ? "copied!" : "copiado!"
-  email.classList.add("copiado")
-  setTimeout(() => { aviso.textContent = avisoOriginal; email.classList.remove("copiado") }, 2200)
-})
-
 // os avatares das seccoes: cada um escreve o seu caminho, apresenta a seccao e fica a falar so dela
 const en = window.lingua === "en"
 const utilizador = "root@garcianotinany"
@@ -176,7 +160,7 @@ const guiao = {
     entrada: ["Vamos conversar?", "Shall we talk?"],
     falas: [
       ["alegre", "Respondo no mesmo dia!", "I reply the same day!"],
-      ["piscar", "Carrega no email e fica copiado.", "Click the email, it gets copied."],
+      ["piscar", "Carrega no email e escreve-me!", "Click the email and write to me!"],
       ["entusiasmado", "Bora construir algo juntos!", "Let's build something together!"],
       ["pensar", "Tens uma vaga remota? Fala comigo.", "Got a remote role? Talk to me."],
       ["orgulhoso", "LinkedIn e GitHub aqui em baixo.", "LinkedIn and GitHub right below."]
@@ -361,6 +345,7 @@ if (temGsap && !parado) {
     gsap.set(esperas, { y: 30 })
     gsap.set(cafe, { opacity: 0, y: 30 })
     gsap.set(a.caixa, { opacity: 0, y: 16 })
+    a.caixa.classList.add("fora")
     let visivel = false, pronto = false, aConversar = false, vez = 0
 
     const beber = () => {
@@ -395,10 +380,10 @@ if (temGsap && !parado) {
       a.svg.classList.add("so-teclar")
       for (let n = 1; n <= a.total; n++) {
         a.escreverAte(n)
-        await esperar(55 + (n % 4 === 0 ? 35 : 0))
+        await esperar(40 + (n % 4 === 0 ? 25 : 0))
       }
       a.svg.classList.remove("so-teclar")
-      await esperar(400)
+      await esperar(250)
       a.calar()
       gsap.to(esperas, { opacity: 1, y: 0, duration: 0.8, stagger: 0.12, ease: "power3.out" })
       aoMostrar[a.seccao]?.()
@@ -417,11 +402,13 @@ if (temGsap && !parado) {
       trigger: "#" + a.seccao, start: "top 65%", end: "bottom 25%",
       onToggle: (s) => {
         visivel = s.isActive
+        // fora do ecra as animacoes do avatar param
+        a.caixa.classList.toggle("fora", !visivel)
         if (visivel) comecar()
       }
     })
     // a seccao que ja esta no ecra quando a abertura acaba tambem comeca
-    depoisDaAbertura.then(() => { if (vigia.isActive) { visivel = true; comecar() } })
+    depoisDaAbertura.then(() => { if (vigia.isActive) { visivel = true; a.caixa.classList.remove("fora"); comecar() } })
   })
 
 }
