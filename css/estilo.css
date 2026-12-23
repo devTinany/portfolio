@@ -135,11 +135,33 @@ svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; 
   width: min(var(--largura), 100% - 48px); margin-inline: auto;
   display: grid; grid-template-columns: 1.2fr 1fr; gap: 60px; align-items: center;
 }
+/* o boneco fica em cima da caixa, com o portatil pousado nela */
+.terminal-bloco { display: inline-flex; flex-direction: column; align-items: center; margin-bottom: 30px; }
+.digitador { display: block; margin-bottom: -4px; overflow: visible; stroke: none; }
+.dig-luz { opacity: 0; }
+.dig-logo { filter: drop-shadow(0 0 1px #a7f432); }
+.dig-olhos { transform-box: fill-box; transform-origin: center; animation: piscar-olhos 4.5s infinite; }
+@keyframes piscar-olhos { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(0); } }
+/* a teclar: as maos sobem e descem uma de cada vez e o ecra pisca na cara */
+.a-teclar .dig-mao-e { animation: tecla 0.22s steps(1) infinite; }
+.a-teclar .dig-mao-d { animation: tecla 0.22s steps(1) infinite 0.11s; }
+.a-teclar .dig-luz { animation: luz 0.5s steps(2) infinite; }
+@keyframes tecla { 0% { transform: translateY(-1px); } 50% { transform: translateY(0); } }
+@keyframes luz { 0% { opacity: 0.03; } 100% { opacity: 0.08; } }
 .terminal {
   display: inline-flex; align-items: center; gap: 9px;
-  padding: 8px 16px; margin-bottom: 30px;
+  padding: 8px 16px;
   background: var(--cartao); border: 1px solid var(--borda); border-radius: 8px;
   font: 400 14px/1 var(--mono); color: var(--verde);
+}
+.terminal-texto { white-space: pre; }
+/* as letras ainda por escrever guardam o lugar para a caixa nao mudar de tamanho */
+.terminal-texto .por-escrever { visibility: hidden; }
+.terminal-texto .agora { visibility: visible; color: transparent; background: var(--verde); }
+.a-escrever .terminal-cursor { visibility: hidden; }
+.terminal-cursor {
+  display: inline-block; width: 8px; height: 15px; margin-left: -5px;
+  background: var(--verde); animation: piscar 0.8s step-end infinite;
 }
 .hero-nome {
   font-size: clamp(54px, 7.4vw, 100px); font-weight: 900;

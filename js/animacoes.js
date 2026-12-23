@@ -76,6 +76,35 @@ if (!parado) {
   setTimeout(passo, 3400)
 }
 
+// o boneco escreve o terminal letra a letra
+const blocoTerminal = document.querySelector(".terminal-bloco")
+const textoTerminal = blocoTerminal.querySelector(".terminal-texto")
+if (!parado) {
+  // cada letra fica escondida mas a ocupar o lugar ate ser escrita
+  const letras = [...textoTerminal.textContent].map((l) => {
+    const s = document.createElement("span")
+    s.textContent = l
+    s.className = "por-escrever"
+    return s
+  })
+  textoTerminal.replaceChildren(...letras)
+  blocoTerminal.classList.add("a-escrever")
+  let i = 0
+  const teclar = () => {
+    if (i > 0) letras[i - 1].className = ""
+    if (i === letras.length) {
+      blocoTerminal.classList.remove("a-escrever", "a-teclar")
+      return
+    }
+    letras[i].className = "por-escrever agora"
+    // pausa um pouco mais nos simbolos, como quem procura a tecla
+    const pausa = /[@:~#]/.test(letras[i].textContent) ? 180 : 0
+    i++
+    setTimeout(teclar, 70 + Math.random() * 80 + pausa)
+  }
+  setTimeout(() => { blocoTerminal.classList.add("a-teclar"); teclar() }, 900)
+}
+
 // copiar o email
 const email = document.querySelector(".rede-email")
 const aviso = email.querySelector(".rede-aviso")
@@ -101,6 +130,7 @@ if (temGsap && !parado) {
   document.body.classList.add("a-entrar")
   gsap.timeline({ defaults: { ease: "power4.out" }, onComplete: () => document.body.classList.remove("a-entrar") })
     .from(".terminal", { y: 20, opacity: 0, duration: 0.7 })
+    .from(".digitador", { y: 18, opacity: 0, duration: 0.7 }, 0.1)
     .from(".linha-dentro", { yPercent: 110, duration: 1.1, stagger: 0.12 }, 0.15)
     .from(".digitacao, .hero-resumo, .disponivel, .hero-botoes", { y: 24, opacity: 0, duration: 0.8, stagger: 0.08 }, 0.55)
     .from(".avatar-foto", { scale: 0.7, opacity: 0, rotate: -12, duration: 1.2 }, 0.3)
